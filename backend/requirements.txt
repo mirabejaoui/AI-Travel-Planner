@@ -1,0 +1,27 @@
+# AI Travel Planner — backend dependencies
+# Install with: pip install -r requirements.txt
+# Python 3.10+ required
+
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi==0.136.1
+uvicorn==0.47.0          # ASGI server for running FastAPI
+
+# ── LangChain ecosystem ───────────────────────────────────────────────────────
+langchain-core==1.4.0
+langchain-community==0.4.1       # TextLoader, FAISS vectorstore, FastEmbedEmbeddings
+langchain-text-splitters==1.1.2
+langchain-groq==1.1.2            # Groq LLM integration (ChatGroq)
+
+# ── LangGraph agent framework ─────────────────────────────────────────────────
+langgraph==1.2.0                 # create_react_agent, ReAct loop
+
+# ── Vector store and embeddings ───────────────────────────────────────────────
+faiss-cpu==1.13.2                # FAISS in-memory vector index (no GPU required)
+fastembed==0.8.0                 # BAAI/bge-small-en-v1.5 embeddings for RAG
+
+# ── Data validation ───────────────────────────────────────────────────────────
+pydantic==2.13.4                 # FastAPI request/response models
+
+# ── HTTP and environment ──────────────────────────────────────────────────────
+requests==2.34.2                 # Calls to OpenWeatherMap, Amadeus, exchangerate-api
+python-dotenv==1.2.2             # Loads GROQ_API_KEY and other keys from .env
